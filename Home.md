@@ -12,6 +12,8 @@ Each client is a process, and there should only be one executable, which means t
 
 must create shared resources (shm, msgq, semaphores).
 
+[Video](https://vimeo.com/user97590543/review/333924508/9208451b10)
+
 Similarly, when a player leaves the game, he/she must check if he/she is the last player on the board.
 
 The last process to quit is responsible for cleaning all IPCs that were created by the first process.
