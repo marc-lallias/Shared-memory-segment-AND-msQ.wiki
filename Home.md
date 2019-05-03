@@ -13,6 +13,7 @@ Each client is a process, and there should only be one executable, which means t
 must create shared resources (shm, msgq, semaphores).
 
 [Video](https://vimeo.com/user97590543/review/333924508/9208451b10)
+`<iframe src="https://vimeo.com/user97590543/review/333924508/9208451b10"></iframe>`
 
 Similarly, when a player leaves the game, he/she must check if he/she is the last player on the board.
 
